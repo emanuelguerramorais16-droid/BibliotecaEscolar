@@ -51,8 +51,35 @@
 
 #Npm testes 
 
+#Estrutura de pastas 
 
+projeto/  
+src/  
+entities/ 
+_testes_/ 
+models/  
+_testes_/ 
+routes/ 
+_testes_/ 
+middlewares/ 
+views/ 
+app.ts 
+serve.ts 
+public/ 
+ ccs/ 
+ js/ 
+ uploads/ 
+ dados/ 
+ jest.config.js 
+ package.json 
+ readme.md 
 
-
-
+ Tabela de rotas 
+metedo    rota           Descrição       auth   status 
+get      /api/produtos   Listar todos    sim     200 
+post    /api/produtos     criar          sim     201/400 
+put    /api/produtos/:id  atualizar      sim     200/404 
+delete /api/produtos/:id  remover        admin   200/404 
+post   /auth/registro     registra       não     201/400 
+post   /auth/login        login          não     200/401 
 
